@@ -1,0 +1,43 @@
+{
+  "name": "construction-equipment-selection-service",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Construction equipment proposals with specification checks and delivery terms",
+  "scripts": {
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "next dev --hostname 127.0.0.1"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/openai": "^0.3.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "docx": "^9.15.3",
+    "drizzle-orm": "^0.45.4",
+    "langsmith": "^0.12.0",
+    "lucide-react": "^1.71.0",
+    "mammoth": "^1.13.0",
+    "next": "^15.5.29",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^3.23.0"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

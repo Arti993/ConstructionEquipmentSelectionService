@@ -1,0 +1,4 @@
+body { margin: 3rem; font-family: system-ui, sans-serif; color: #202c3b; background: #f7f5f2; }
+
+.brand > svg { flex-shrink: 0; }
+.eyebrow, .sidebar-bottom > span { overflow-wrap: anywhere; }
