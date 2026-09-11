@@ -1,0 +1,1584 @@
+[
+  {
+    "id": "BQ-0001",
+    "name": "Бетономешалка электрическая 120 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3120000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 120,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0002",
+    "name": "Бетономешалка электрическая 120 л 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3770000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 120,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0003",
+    "name": "Бетономешалка электрическая 140 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3340000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 140,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0004",
+    "name": "Бетономешалка электрическая 140 л 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3990000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 140,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0005",
+    "name": "Бетономешалка электрическая 160 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3560000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 160,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0006",
+    "name": "Бетономешалка электрическая 160 л 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4210000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 160,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0007",
+    "name": "Бетономешалка электрическая 180 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3780000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 180,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0008",
+    "name": "Бетономешалка электрическая 180 л 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4430000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 180,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0009",
+    "name": "Бетономешалка электрическая 200 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4000000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 200,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0010",
+    "name": "Бетономешалка электрическая 200 л 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4650000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 200,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0011",
+    "name": "Бетономешалка электрическая 250 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4550000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 250,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0012",
+    "name": "Бетономешалка электрическая 250 л 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 5200000,
+    "spec": {
+      "kind": "concrete_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 250,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0013",
+    "name": "Виброплита бензиновая масса 60 кг 10 кН 3.2 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 6800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 60,
+      "forceKn": 10,
+      "powerKw": 3.2,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0014",
+    "name": "Виброплита бензиновая масса 60 кг 10 кН 3.2 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 8800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 60,
+      "forceKn": 10,
+      "powerKw": 3.2,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0015",
+    "name": "Виброплита дизельная масса 60 кг 10 кН 3.2 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 10300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 60,
+      "forceKn": 10,
+      "powerKw": 3.2,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0016",
+    "name": "Виброплита дизельная масса 60 кг 10 кН 3.2 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 12300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 60,
+      "forceKn": 10,
+      "powerKw": 3.2,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0017",
+    "name": "Виброплита бензиновая масса 90 кг 15 кН 4.5 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 8300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 90,
+      "forceKn": 15,
+      "powerKw": 4.5,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0018",
+    "name": "Виброплита бензиновая масса 90 кг 15 кН 4.5 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 10300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 90,
+      "forceKn": 15,
+      "powerKw": 4.5,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0019",
+    "name": "Виброплита дизельная масса 90 кг 15 кН 4.5 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 11800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 90,
+      "forceKn": 15,
+      "powerKw": 4.5,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0020",
+    "name": "Виброплита дизельная масса 90 кг 15 кН 4.5 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 13800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 90,
+      "forceKn": 15,
+      "powerKw": 4.5,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0021",
+    "name": "Виброплита бензиновая масса 120 кг 20 кН 5.5 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 9800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 120,
+      "forceKn": 20,
+      "powerKw": 5.5,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0022",
+    "name": "Виброплита бензиновая масса 120 кг 20 кН 5.5 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 11800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 120,
+      "forceKn": 20,
+      "powerKw": 5.5,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0023",
+    "name": "Виброплита дизельная масса 120 кг 20 кН 5.5 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 13300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 120,
+      "forceKn": 20,
+      "powerKw": 5.5,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0024",
+    "name": "Виброплита дизельная масса 120 кг 20 кН 5.5 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 15300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 120,
+      "forceKn": 20,
+      "powerKw": 5.5,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0025",
+    "name": "Виброплита бензиновая масса 160 кг 25 кН 6.5 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 11800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 160,
+      "forceKn": 25,
+      "powerKw": 6.5,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0026",
+    "name": "Виброплита бензиновая масса 160 кг 25 кН 6.5 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 13800000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 160,
+      "forceKn": 25,
+      "powerKw": 6.5,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0027",
+    "name": "Виброплита дизельная масса 160 кг 25 кН 6.5 кВт прямоходная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 15300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 160,
+      "forceKn": 25,
+      "powerKw": 6.5,
+      "travel": "forward",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0028",
+    "name": "Виброплита дизельная масса 160 кг 25 кН 6.5 кВт реверсивная стандарт",
+    "unit": "pcs",
+    "priceKopecks": 17300000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "diesel",
+      "massKg": 160,
+      "forceKn": 25,
+      "powerKw": 6.5,
+      "travel": "reversible",
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0029",
+    "name": "Виброплита бензиновая масса 90 кг 15 кН 4.5 кВт прямоходная колесный комплект",
+    "unit": "pcs",
+    "priceKopecks": 8900000,
+    "spec": {
+      "kind": "plate_compactor",
+      "powerSource": "petrol",
+      "massKg": 90,
+      "forceKn": 15,
+      "powerKw": 4.5,
+      "travel": "forward",
+      "configuration": "wheel-kit"
+    }
+  },
+  {
+    "id": "BQ-0030",
+    "name": "Вибротрамбовка бензиновая масса 60 кг 10 кН",
+    "unit": "pcs",
+    "priceKopecks": 10700000,
+    "spec": {
+      "kind": "tamping_ram",
+      "powerSource": "petrol",
+      "massKg": 60,
+      "forceKn": 10
+    }
+  },
+  {
+    "id": "BQ-0031",
+    "name": "Вибротрамбовка бензиновая масса 70 кг 13 кН",
+    "unit": "pcs",
+    "priceKopecks": 11400000,
+    "spec": {
+      "kind": "tamping_ram",
+      "powerSource": "petrol",
+      "massKg": 70,
+      "forceKn": 13
+    }
+  },
+  {
+    "id": "BQ-0032",
+    "name": "Вибротрамбовка бензиновая масса 80 кг 16 кН",
+    "unit": "pcs",
+    "priceKopecks": 12100000,
+    "spec": {
+      "kind": "tamping_ram",
+      "powerSource": "petrol",
+      "massKg": 80,
+      "forceKn": 16
+    }
+  },
+  {
+    "id": "BQ-0033",
+    "name": "Генератор бензиновый 3 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 5900000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 3,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0034",
+    "name": "Генератор бензиновый 3 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 7100000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 3,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0035",
+    "name": "Генератор дизельный 3 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 10100000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 3,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0036",
+    "name": "Генератор дизельный 3 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 11300000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 3,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0037",
+    "name": "Генератор бензиновый 5 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 7700000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 5,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0038",
+    "name": "Генератор бензиновый 5 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 8900000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 5,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0039",
+    "name": "Генератор дизельный 5 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 11900000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 5,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0040",
+    "name": "Генератор дизельный 5 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 13100000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 5,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0041",
+    "name": "Генератор бензиновый 7 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 9500000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 7,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0042",
+    "name": "Генератор бензиновый 7 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 10700000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 7,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0043",
+    "name": "Генератор дизельный 7 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 13700000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 7,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0044",
+    "name": "Генератор дизельный 7 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 14900000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 7,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0045",
+    "name": "Генератор бензиновый 10 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 12200000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 10,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0046",
+    "name": "Генератор бензиновый 10 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 13400000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 10,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0047",
+    "name": "Генератор дизельный 10 кВт 230 В 1 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 16400000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 10,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0048",
+    "name": "Генератор дизельный 10 кВт 400 В 3 фаза стандарт",
+    "unit": "pcs",
+    "priceKopecks": 17600000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "diesel",
+      "powerKw": 10,
+      "voltageV": 400,
+      "phases": 3,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0049",
+    "name": "Генератор бензиновый 5 кВт 230 В 1 фаза колесный комплект",
+    "unit": "pcs",
+    "priceKopecks": 8150000,
+    "spec": {
+      "kind": "generator",
+      "powerSource": "petrol",
+      "powerKw": 5,
+      "voltageV": 230,
+      "phases": 1,
+      "configuration": "wheel-kit"
+    }
+  },
+  {
+    "id": "BQ-0050",
+    "name": "Компрессор электрический 200 л/мин 8 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4600000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 200,
+      "pressureBar": 8,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0051",
+    "name": "Компрессор электрический 200 л/мин 8 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 5100000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 200,
+      "pressureBar": 8,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0052",
+    "name": "Компрессор электрический 200 л/мин 10 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4800000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 200,
+      "pressureBar": 10,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0053",
+    "name": "Компрессор электрический 200 л/мин 10 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 5300000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 200,
+      "pressureBar": 10,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0054",
+    "name": "Компрессор электрический 350 л/мин 8 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 5950000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 350,
+      "pressureBar": 8,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0055",
+    "name": "Компрессор электрический 350 л/мин 8 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 6450000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 350,
+      "pressureBar": 8,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0056",
+    "name": "Компрессор электрический 350 л/мин 10 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 6150000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 350,
+      "pressureBar": 10,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0057",
+    "name": "Компрессор электрический 350 л/мин 10 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 6650000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 350,
+      "pressureBar": 10,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0058",
+    "name": "Компрессор электрический 500 л/мин 8 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 7300000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 500,
+      "pressureBar": 8,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0059",
+    "name": "Компрессор электрический 500 л/мин 8 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 7800000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 500,
+      "pressureBar": 8,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0060",
+    "name": "Компрессор электрический 500 л/мин 10 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 7500000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 500,
+      "pressureBar": 10,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0061",
+    "name": "Компрессор электрический 500 л/мин 10 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 8000000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 500,
+      "pressureBar": 10,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0062",
+    "name": "Компрессор электрический 700 л/мин 8 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 9100000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 700,
+      "pressureBar": 8,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0063",
+    "name": "Компрессор электрический 700 л/мин 8 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 9600000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 700,
+      "pressureBar": 8,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0064",
+    "name": "Компрессор электрический 700 л/мин 10 бар 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 9300000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 700,
+      "pressureBar": 10,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0065",
+    "name": "Компрессор электрический 700 л/мин 10 бар 400 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 9800000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 700,
+      "pressureBar": 10,
+      "voltageV": 400,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0066",
+    "name": "Компрессор электрический 350 л/мин 8 бар 230 В комплект шлангов",
+    "unit": "pcs",
+    "priceKopecks": 6300000,
+    "spec": {
+      "kind": "air_compressor",
+      "powerSource": "electric",
+      "flowLpm": 350,
+      "pressureBar": 8,
+      "voltageV": 230,
+      "configuration": "hose-kit"
+    }
+  },
+  {
+    "id": "BQ-0067",
+    "name": "Тепловая пушка электрическая 3 кВт 230 В",
+    "unit": "pcs",
+    "priceKopecks": 1220000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "electric",
+      "powerKw": 3,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0068",
+    "name": "Тепловая пушка электрическая 5 кВт 230 В",
+    "unit": "pcs",
+    "priceKopecks": 1600000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "electric",
+      "powerKw": 5,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0069",
+    "name": "Тепловая пушка электрическая 9 кВт 400 В",
+    "unit": "pcs",
+    "priceKopecks": 2360000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "electric",
+      "powerKw": 9,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0070",
+    "name": "Тепловая пушка электрическая 15 кВт 400 В",
+    "unit": "pcs",
+    "priceKopecks": 3500000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "electric",
+      "powerKw": 15,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0071",
+    "name": "Тепловая пушка дизельная 20 кВт 230 В",
+    "unit": "pcs",
+    "priceKopecks": 5000000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "diesel",
+      "powerKw": 20,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0072",
+    "name": "Тепловая пушка дизельная 30 кВт 230 В",
+    "unit": "pcs",
+    "priceKopecks": 6600000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "diesel",
+      "powerKw": 30,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0073",
+    "name": "Тепловая пушка дизельная 50 кВт 230 В",
+    "unit": "pcs",
+    "priceKopecks": 9800000,
+    "spec": {
+      "kind": "heat_gun",
+      "powerSource": "diesel",
+      "powerKw": 50,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0074",
+    "name": "Промышленный пылесос электрический 1.2 кВт 20 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 2100000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.2,
+      "capacityLiters": 20,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0075",
+    "name": "Промышленный пылесос электрический 1.2 кВт 30 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 2550000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.2,
+      "capacityLiters": 30,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0076",
+    "name": "Промышленный пылесос электрический 1.2 кВт 50 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3450000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.2,
+      "capacityLiters": 50,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0077",
+    "name": "Промышленный пылесос электрический 1.5 кВт 20 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 2400000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.5,
+      "capacityLiters": 20,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0078",
+    "name": "Промышленный пылесос электрический 1.5 кВт 30 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 2850000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.5,
+      "capacityLiters": 30,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0079",
+    "name": "Промышленный пылесос электрический 1.5 кВт 50 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3750000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.5,
+      "capacityLiters": 50,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0080",
+    "name": "Промышленный пылесос электрический 2.4 кВт 20 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3300000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 2.4,
+      "capacityLiters": 20,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0081",
+    "name": "Промышленный пылесос электрический 2.4 кВт 30 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 3750000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 2.4,
+      "capacityLiters": 30,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0082",
+    "name": "Промышленный пылесос электрический 2.4 кВт 50 л 230 В стандарт",
+    "unit": "pcs",
+    "priceKopecks": 4650000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 2.4,
+      "capacityLiters": 50,
+      "voltageV": 230,
+      "configuration": "standard"
+    }
+  },
+  {
+    "id": "BQ-0083",
+    "name": "Промышленный пылесос электрический 1.5 кВт 30 л 230 В комплект шлангов",
+    "unit": "pcs",
+    "priceKopecks": 3150000,
+    "spec": {
+      "kind": "industrial_vacuum",
+      "powerSource": "electric",
+      "powerKw": 1.5,
+      "capacityLiters": 30,
+      "voltageV": 230,
+      "configuration": "hose-kit"
+    }
+  },
+  {
+    "id": "BQ-0084",
+    "name": "Сварочный инвертор электрический 160 А 230 В",
+    "unit": "pcs",
+    "priceKopecks": 2560000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 160,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0085",
+    "name": "Сварочный инвертор электрический 160 А 400 В",
+    "unit": "pcs",
+    "priceKopecks": 3960000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 160,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0086",
+    "name": "Сварочный инвертор электрический 180 А 230 В",
+    "unit": "pcs",
+    "priceKopecks": 2880000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 180,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0087",
+    "name": "Сварочный инвертор электрический 180 А 400 В",
+    "unit": "pcs",
+    "priceKopecks": 4280000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 180,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0088",
+    "name": "Сварочный инвертор электрический 200 А 230 В",
+    "unit": "pcs",
+    "priceKopecks": 3200000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 200,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0089",
+    "name": "Сварочный инвертор электрический 200 А 400 В",
+    "unit": "pcs",
+    "priceKopecks": 4600000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 200,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0090",
+    "name": "Сварочный инвертор электрический 250 А 230 В",
+    "unit": "pcs",
+    "priceKopecks": 4000000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 250,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0091",
+    "name": "Сварочный инвертор электрический 250 А 400 В",
+    "unit": "pcs",
+    "priceKopecks": 5400000,
+    "spec": {
+      "kind": "welding_inverter",
+      "powerSource": "electric",
+      "currentAmps": 250,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0092",
+    "name": "Швонарезчик бензиновый диск 350 мм глубина 120 мм",
+    "unit": "pcs",
+    "priceKopecks": 10500000,
+    "spec": {
+      "kind": "concrete_saw",
+      "powerSource": "petrol",
+      "discMm": 350,
+      "cutDepthMm": 120
+    }
+  },
+  {
+    "id": "BQ-0093",
+    "name": "Швонарезчик электрический диск 350 мм глубина 120 мм",
+    "unit": "pcs",
+    "priceKopecks": 12300000,
+    "spec": {
+      "kind": "concrete_saw",
+      "powerSource": "electric",
+      "discMm": 350,
+      "cutDepthMm": 120
+    }
+  },
+  {
+    "id": "BQ-0094",
+    "name": "Швонарезчик бензиновый диск 400 мм глубина 150 мм",
+    "unit": "pcs",
+    "priceKopecks": 12000000,
+    "spec": {
+      "kind": "concrete_saw",
+      "powerSource": "petrol",
+      "discMm": 400,
+      "cutDepthMm": 150
+    }
+  },
+  {
+    "id": "BQ-0095",
+    "name": "Швонарезчик электрический диск 400 мм глубина 150 мм",
+    "unit": "pcs",
+    "priceKopecks": 13800000,
+    "spec": {
+      "kind": "concrete_saw",
+      "powerSource": "electric",
+      "discMm": 400,
+      "cutDepthMm": 150
+    }
+  },
+  {
+    "id": "BQ-0096",
+    "name": "Швонарезчик бензиновый диск 450 мм глубина 170 мм",
+    "unit": "pcs",
+    "priceKopecks": 13500000,
+    "spec": {
+      "kind": "concrete_saw",
+      "powerSource": "petrol",
+      "discMm": 450,
+      "cutDepthMm": 170
+    }
+  },
+  {
+    "id": "BQ-0097",
+    "name": "Швонарезчик электрический диск 450 мм глубина 170 мм",
+    "unit": "pcs",
+    "priceKopecks": 15300000,
+    "spec": {
+      "kind": "concrete_saw",
+      "powerSource": "electric",
+      "discMm": 450,
+      "cutDepthMm": 170
+    }
+  },
+  {
+    "id": "BQ-0098",
+    "name": "Растворосмеситель электрический 80 л 230 В",
+    "unit": "pcs",
+    "priceKopecks": 7800000,
+    "spec": {
+      "kind": "mortar_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 80,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0099",
+    "name": "Растворосмеситель электрический 80 л 400 В",
+    "unit": "pcs",
+    "priceKopecks": 8700000,
+    "spec": {
+      "kind": "mortar_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 80,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0100",
+    "name": "Растворосмеситель электрический 100 л 230 В",
+    "unit": "pcs",
+    "priceKopecks": 8700000,
+    "spec": {
+      "kind": "mortar_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 100,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0101",
+    "name": "Растворосмеситель электрический 100 л 400 В",
+    "unit": "pcs",
+    "priceKopecks": 9600000,
+    "spec": {
+      "kind": "mortar_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 100,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0102",
+    "name": "Растворосмеситель электрический 120 л 230 В",
+    "unit": "pcs",
+    "priceKopecks": 9600000,
+    "spec": {
+      "kind": "mortar_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 120,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0103",
+    "name": "Растворосмеситель электрический 120 л 400 В",
+    "unit": "pcs",
+    "priceKopecks": 10500000,
+    "spec": {
+      "kind": "mortar_mixer",
+      "powerSource": "electric",
+      "capacityLiters": 120,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0104",
+    "name": "Строительный подъемник электрический грузоподъемность 250 кг высота 12 м 230 В",
+    "unit": "set",
+    "priceKopecks": 5560000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 250,
+      "heightM": 12,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0105",
+    "name": "Строительный подъемник электрический грузоподъемность 250 кг высота 20 м 230 В",
+    "unit": "set",
+    "priceKopecks": 6200000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 250,
+      "heightM": 20,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0106",
+    "name": "Строительный подъемник электрический грузоподъемность 250 кг высота 30 м 230 В",
+    "unit": "set",
+    "priceKopecks": 7000000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 250,
+      "heightM": 30,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0107",
+    "name": "Строительный подъемник электрический грузоподъемность 500 кг высота 12 м 230 В",
+    "unit": "set",
+    "priceKopecks": 7560000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 500,
+      "heightM": 12,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0108",
+    "name": "Строительный подъемник электрический грузоподъемность 500 кг высота 20 м 230 В",
+    "unit": "set",
+    "priceKopecks": 8200000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 500,
+      "heightM": 20,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0109",
+    "name": "Строительный подъемник электрический грузоподъемность 500 кг высота 30 м 230 В",
+    "unit": "set",
+    "priceKopecks": 9000000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 500,
+      "heightM": 30,
+      "voltageV": 230
+    }
+  },
+  {
+    "id": "BQ-0110",
+    "name": "Строительный подъемник электрический грузоподъемность 1000 кг высота 12 м 400 В",
+    "unit": "set",
+    "priceKopecks": 11560000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 1000,
+      "heightM": 12,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0111",
+    "name": "Строительный подъемник электрический грузоподъемность 1000 кг высота 20 м 400 В",
+    "unit": "set",
+    "priceKopecks": 12200000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 1000,
+      "heightM": 20,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0112",
+    "name": "Строительный подъемник электрический грузоподъемность 1000 кг высота 30 м 400 В",
+    "unit": "set",
+    "priceKopecks": 13000000,
+    "spec": {
+      "kind": "construction_hoist",
+      "powerSource": "electric",
+      "loadKg": 1000,
+      "heightM": 30,
+      "voltageV": 400
+    }
+  },
+  {
+    "id": "BQ-0113",
+    "name": "Мотопомпа бензиновая 400 л/мин напор 25 м патрубок 50 мм",
+    "unit": "pcs",
+    "priceKopecks": 4400000,
+    "spec": {
+      "kind": "water_pump",
+      "powerSource": "petrol",
+      "flowLpm": 400,
+      "headM": 25,
+      "hoseMm": 50
+    }
+  },
+  {
+    "id": "BQ-0114",
+    "name": "Мотопомпа дизельная 400 л/мин напор 25 м патрубок 50 мм",
+    "unit": "pcs",
+    "priceKopecks": 6700000,
+    "spec": {
+      "kind": "water_pump",
+      "powerSource": "diesel",
+      "flowLpm": 400,
+      "headM": 25,
+      "hoseMm": 50
+    }
+  },
+  {
+    "id": "BQ-0115",
+    "name": "Мотопомпа бензиновая 600 л/мин напор 30 м патрубок 80 мм",
+    "unit": "pcs",
+    "priceKopecks": 5700000,
+    "spec": {
+      "kind": "water_pump",
+      "powerSource": "petrol",
+      "flowLpm": 600,
+      "headM": 30,
+      "hoseMm": 80
+    }
+  },
+  {
+    "id": "BQ-0116",
+    "name": "Мотопомпа дизельная 600 л/мин напор 30 м патрубок 80 мм",
+    "unit": "pcs",
+    "priceKopecks": 8000000,
+    "spec": {
+      "kind": "water_pump",
+      "powerSource": "diesel",
+      "flowLpm": 600,
+      "headM": 30,
+      "hoseMm": 80
+    }
+  },
+  {
+    "id": "BQ-0117",
+    "name": "Мотопомпа бензиновая 1000 л/мин напор 35 м патрубок 100 мм",
+    "unit": "pcs",
+    "priceKopecks": 8300000,
+    "spec": {
+      "kind": "water_pump",
+      "powerSource": "petrol",
+      "flowLpm": 1000,
+      "headM": 35,
+      "hoseMm": 100
+    }
+  },
+  {
+    "id": "BQ-0118",
+    "name": "Мотопомпа дизельная 1000 л/мин напор 35 м патрубок 100 мм",
+    "unit": "pcs",
+    "priceKopecks": 10600000,
+    "spec": {
+      "kind": "water_pump",
+      "powerSource": "diesel",
+      "flowLpm": 1000,
+      "headM": 35,
+      "hoseMm": 100
+    }
+  }
+]
