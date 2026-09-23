@@ -9,3 +9,7 @@ Typed equipment catalogue, strict specification matching and validated request p
 ## 0.2.0 — 2026-09-18
 
 Persistent accounts and catalogue versions, proposal review, commercial terms and document import/export.
+
+## 0.3.0 — 2026-09-23
+
+Bilingual review workspace, durable calculations, tool-based assistant, optional hybrid search and MCP exports.
