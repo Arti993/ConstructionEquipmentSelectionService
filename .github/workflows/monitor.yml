@@ -1,0 +1,29 @@
+name: Optional service monitor
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+permissions:
+  contents: read
+concurrency:
+  group: service-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    if: vars.ENABLE_MONITOR == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/cache@v4
+        with:
+          path: .data/monitor.json
+          key: monitor-${{ github.run_id }}
+          restore-keys: monitor-
+      - run: npm run monitor
+        env:
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
