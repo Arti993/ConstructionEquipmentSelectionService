@@ -4,6 +4,7 @@ import type { EstimateRow } from "./estimate.ts";
 import { matchLine, compatible } from "./match.ts";
 import { normalize } from "./normalize.ts";
 import { lineTotal, totals } from "./money.ts";
+import { expiryDate } from "./validity.ts";
 export interface QuoteLine extends EstimateRow {
   id: string;
   status: "matched" | "ambiguous" | "not_found" | "needs_review" | "confirmed";
@@ -108,7 +109,5 @@ export function confirmLine(quote: Quote, lineId: string, product: Product) {
 }
 
 export function validUntil(quote: Quote): string {
-  const day = new Date(quote.createdAt);
-  day.setUTCDate(day.getUTCDate() + quote.validityDays);
-  return day.toISOString().slice(0, 10);
+  return expiryDate(quote.createdAt, quote.validityDays);
 }

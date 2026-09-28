@@ -363,7 +363,7 @@ h3 {
   inset: 0 auto 0 0;
 }
 .sidebar .brand {
-  color: #66d0c0;
+  color: #ffba8d;
 }
 .sidebar .brand small {
   color: #a7c2c9;
@@ -397,7 +397,7 @@ h3 {
 }
 .nav-item.active {
   color: #fff;
-  background: #244652;
+  background: #69402c;
 }
 .nav-item small {
   margin-left: auto;
@@ -624,6 +624,7 @@ td {
 }
 .quote-adjustments {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
   align-items: flex-end;
 }
@@ -1179,9 +1180,6 @@ select {
   padding-right: 30px !important;
 }
 
-.adjustments {
-  flex-wrap: wrap;
-}
 .total-block small {
   display: block;
 }
