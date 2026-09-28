@@ -30,6 +30,7 @@ export async function hybridSearch(
 ) {
   const lexical = searchCatalog(query, catalog.items, 20);
   if (
+    /\bBQ-\d{4}\b/i.test(query) ||
     !process.env.DATABASE_URL ||
     !process.env.EMBEDDING_API_KEY
   )
