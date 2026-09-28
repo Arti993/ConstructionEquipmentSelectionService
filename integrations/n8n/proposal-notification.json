@@ -1,0 +1,66 @@
+{
+  "name": "ConstructionEquipmentSelectionService — proposal events",
+  "active": false,
+  "nodes": [
+    {
+      "id": "webhook",
+      "name": "Proposal event",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "construction-equipment-selection-service-events",
+        "responseMode": "onReceived",
+        "authentication": "headerAuth"
+      }
+    },
+    {
+      "id": "summary",
+      "name": "Notification fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "event",
+              "name": "eventId",
+              "type": "string",
+              "value": "={{ $json.body.eventId }}"
+            },
+            {
+              "id": "quote",
+              "name": "quoteId",
+              "type": "string",
+              "value": "={{ $json.body.quoteId }}"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Proposal event": {
+      "main": [
+        [
+          {
+            "node": "Notification fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

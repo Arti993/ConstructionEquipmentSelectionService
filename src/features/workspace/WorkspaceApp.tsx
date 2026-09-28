@@ -14,6 +14,7 @@ import type { Quote } from "../../domain/quote";
 import type { EstimateRow } from "../../domain/estimate";
 import type { CatalogVersion } from "../../server/storage";
 import { money } from "../../domain/money";
+import { expiryDate } from "../../domain/validity";
 import { ReviewChoice } from "./ReviewChoice";
 import { AccountDialog } from "./AccountDialog";
 const sample =
@@ -632,10 +633,11 @@ export function WorkspaceApp() {
                           t.validUntil +
                           ": " +
                           new Date(
-                            new Date(quote.createdAt).getTime() +
-                              quote.validityDays * 86400000,
+                            expiryDate(quote.createdAt, quote.validityDays) +
+                              "T00:00:00Z",
                           ).toLocaleDateString(
                             locale === "ru" ? "ru-RU" : "en-GB",
+                            { timeZone: "UTC" },
                           )}
                       </small>
                       {sums.unresolved ? (

@@ -1,16 +1,25 @@
 {
   "name": "construction-equipment-selection-service",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Construction equipment proposals with specification checks and delivery terms",
   "scripts": {
+    "dev": "node scripts/dev.mjs",
     "build": "next build",
     "start": "next start --hostname 127.0.0.1",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "dev": "next dev --hostname 127.0.0.1"
+    "eval": "node scripts/evaluate.ts",
+    "ci": "npm run typecheck && npm test && npm run eval && npm run build",
+    "worker": "node --env-file-if-exists=.env.local scripts/worker.ts",
+    "db:migrate": "node --env-file-if-exists=.env.local scripts/migrate.ts",
+    "rag:index": "node --env-file-if-exists=.env.local scripts/index-catalog.ts",
+    "smoke": "node scripts/smoke.mjs",
+    "notify": "node --env-file-if-exists=.env.local scripts/notify.ts",
+    "monitor": "node --env-file-if-exists=.env.local scripts/monitor.mjs",
+    "setup": "node scripts/setup.mjs"
   },
   "dependencies": {
     "@langchain/core": "^0.3.0",
