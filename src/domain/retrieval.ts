@@ -9,11 +9,14 @@ export function searchCatalog(query: string, items: Product[], limit = 6) {
       .replace(/ё/g, "е")
       .match(/[a-zа-я0-9]+/g) ?? [];
   if (!tokens.length) return [];
+  const sku = query.match(/\bBQ-\d{4}\b/i)?.[0].toUpperCase();
   return items
-    .filter((item) => compatible(spec, item.spec))
+    .filter((item) => (!sku || item.id === sku) && compatible(spec, item.spec))
     .map((item) => {
       const name = item.name.toLowerCase().replace(/ё/g, "е");
-      const score = tokens.reduce(
+      const score = sku
+        ? 1
+        : tokens.reduce(
             (sum, token) => sum + (name.includes(token) ? 1 : 0),
             0,
           ) / tokens.length;
